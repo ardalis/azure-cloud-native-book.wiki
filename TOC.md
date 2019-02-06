@@ -1,40 +1,50 @@
 # Architecting Cloud Native .NET applications for Azure (v 0.2)
  
-## I.	What is Cloud Native?
+## I.	What is Cloud Native? (40-50 pages)
 
-### A.	Requirements for today's modern application
-### B.	Defining cloud native
+### A.	Requirements for today's modern application (2 pages)
+### B.	Defining cloud native (20-30 pages)
 1.	Design goals of a Cloud Native architecture
-  -	12-Factor Application methodology
+  -	12-Factor Application methodology (10 pages?)
   -	Evolving to microservices
   -	Cloud-native design principles
 1.	Leveraging fully-managed, cloud-native services
 1.	Automation/DevOps
-### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native
-### D.	The Cloud Native Development Stack (Developer Toolbox)
+
+### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native (5 pages)
+
+### D.	The Cloud Native Development Stack (Developer Toolbox) (10 pages)
 1.	Choosing an OS
 2.	.NET Core Platform
 3.	Tooling: IDE vs. Editor
 4.	Azure DevOps vs. GitHub
 5.	Team development with Azure Dev Spaces
-### E.	The CNCF (Cloud Native Computing Foundation)
+### E.	The CNCF (Cloud Native Computing Foundation) (2 pages)
 
-## II.	Cloud Infrastructure for Containers
-A.	Development: Containerized vs. native
+## II.	Cloud Infrastructure for Containers (10 pages)
+
+### A.	Development: Containerized vs. native (5 pages)
+
 1.	Kubernetes MiniKube
-2.	Kubernetes server from Docker for Windows Desktop
-B.	Production: Containerized vs. native
+1.	Kubernetes server from Docker for Windows Desktop
+
+### B.	Production: Containerized vs. native (5 pages)
+
 1.	Container orchestration – AKS Implementation
-2.	Container registries – ACR Implementation
+1.	Container registries – ACR Implementation
  
-III.	Implementation of a Cloud Native App
-A.	Introducing the eShop reference app
-B.	Mapping eShop to Azure services
-C.	Hosting the eShop application
+## III.	Implementation of a Cloud Native App
+
+### A.	Introducing the eShop reference app
+
+### B.	Mapping eShop to Azure services
+
+### C.	Hosting the eShop application
+
 1.	Azure Kubernetes Service implementation
-2.	Azure Serverless (Functions and Logic Apps) implementation
+1.	Azure Serverless (Functions and Logic Apps) implementation
   
-IV.	Communication Patterns
+## IV.	Communication Patterns
 A.	Client Communication
 1.	API Gateway patterns and frameworks
 2.	Azure API Mgmt/API Serverless Mgmt implementation
