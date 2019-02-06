@@ -1,6 +1,7 @@
 # Architecting Cloud Native .NET applications for Azure (v 0.2)
  
 ## I.	What is Cloud Native? (40-50 pages)
+ 
 
 !NOTE: Break this up into 2-3 chapters.
 
