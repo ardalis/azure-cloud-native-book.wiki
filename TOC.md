@@ -127,19 +127,27 @@
 
 ### F.	gRPC
 
+## VIII.	Scaling and High Availability
 
-VIII.	Scaling and High Availability
-A.	Application scalability patterns
-B.	X-, Y- and Z-Axis Scaling for Microservice app
-C.	Caching options in Azure
-D.	CDNs in Azure
-E.	Load Balancing In Azure
-F.	Explore scalability features built-into various Azure services
+### A.	Application scalability patterns
 
-IX.	Identity
-A.	Identity in the Cloud
-B.	Azure Active Directory
-C.	SAS-Token security – delegated access to Azure resources
+### B.	X-, Y- and Z-Axis Scaling for Microservice app
+
+### C.	Caching options in Azure
+
+### D.	CDNs in Azure
+
+### E.	Load Balancing In Azure
+
+### F.	Explore scalability features built-into various Azure services
+
+## IX.	Identity
+
+### A.	Identity in the Cloud
+
+### B.	Azure Active Directory
+
+### C.	SAS-Token security – delegated access to Azure resources
 
 X.	Security
 A.	Azure security for Clout Native apps
