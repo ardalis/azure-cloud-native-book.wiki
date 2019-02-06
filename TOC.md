@@ -6,13 +6,12 @@
 ### B.	Defining cloud native
 
 1.	Design goals of a Cloud Native architecture
-
 -	12-Factor Application methodology
 -	Evolving to microservices
 -	Cloud-native design principles
-2.	Leveraging fully-managed, cloud-native services
-3.	Automation/DevOps
-C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native
+1.	Leveraging fully-managed, cloud-native services
+1.	Automation/DevOps
+### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native
 D.	The Cloud Native Development Stack (Developer Toolbox)
 1.	Choosing an OS
 2.	.NET Core Platform
