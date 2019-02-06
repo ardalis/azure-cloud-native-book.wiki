@@ -129,35 +129,47 @@
 
 ### F.	gRPC - Google RPC (2 pages)
 
-## VIII.	Scaling and High Availability
+## VIII. Scaling and High Availability (22 pages)
 
-### A.	Application scalability patterns
+### A.	Application scalability patterns (2 pages)
 
-### B.	X-, Y- and Z-Axis Scaling for Microservice app
+1. Up
+1. Out
 
-### C.	Caching options in Azure
+### B.	X-, Y- and Z-Axis Scaling for Microservice app (2 pages)
 
-### D.	CDNs in Azure
+### C.	Caching options in Azure (4 pages)
 
-### E.	Load Balancing In Azure
+### D.	CDNs in Azure (2 pages)
 
-### F.	Explore scalability features built-into various Azure services
+### E.	Load Balancing In Azure (2 pages)
 
-## IX.	Identity
+1. Level 4
+1. Level 7 
 
-### A.	Identity in the Cloud
+### F.	Explore scalability features built-into various Azure services (10 pages)
 
-### B.	Azure Active Directory
+## IX.	Identity (8 pages)
 
-### C.	SAS-Token security – delegated access to Azure resources
+### A.	Identity in the Cloud (2 pages)
 
-X.	Security
-A.	Azure security for Clout Native apps
-B.	Azure Virtual Networks - Discussion
-C.	Network Security Groups - Discussion
-D.	RBAC for restricting access to Azure resources
-E.	Azure Key Vault for securing secrets
-F.	Encryption in transit/at rest on Azure resources
+### B.	Azure Active Directory (2 pages)
+
+### C.	SAS-Token security – delegated access to Azure resources (4 pages)
+
+## X. Security
+
+### A.	Azure security for Clout Native apps
+
+### B.	Azure Virtual Networks - Discussion
+
+### C.	Network Security Groups - Discussion
+
+### D.	RBAC for restricting access to Azure resources
+
+### E.	Azure Key Vault for securing secrets
+
+### F.	Encryption in transit/at rest on Azure resources
 
 XI.	Automation
 A.	Azure DevOps
