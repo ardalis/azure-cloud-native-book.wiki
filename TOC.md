@@ -4,7 +4,6 @@
 
 ### A.	Requirements for today's modern application
 ### B.	Defining cloud native
-
 1.	Design goals of a Cloud Native architecture
   -	12-Factor Application methodology
   -	Evolving to microservices
@@ -12,15 +11,15 @@
 1.	Leveraging fully-managed, cloud-native services
 1.	Automation/DevOps
 ### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native
-D.	The Cloud Native Development Stack (Developer Toolbox)
+### D.	The Cloud Native Development Stack (Developer Toolbox)
 1.	Choosing an OS
 2.	.NET Core Platform
 3.	Tooling: IDE vs. Editor
 4.	Azure DevOps vs. GitHub
 5.	Team development with Azure Dev Spaces
-E.	The CNCF (Cloud Native Computing Foundation)
+### E.	The CNCF (Cloud Native Computing Foundation)
 
-II.	Cloud Infrastructure for Containers
+## II.	Cloud Infrastructure for Containers
 A.	Development: Containerized vs. native
 1.	Kubernetes MiniKube
 2.	Kubernetes server from Docker for Windows Desktop
