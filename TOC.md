@@ -54,61 +54,79 @@
 ### B.	Interservice Communication
 
 1.	Request/Response
-a)	Patterns/Anit-patterns
-b)	Request/Reply – Sync over Async (Discussion – no code implantation)
-c)	Azure Service Bus/Azure Storage Queue implementation
+  -	Patterns/Anti-patterns
+  -	Request/Reply – Sync over Async (Discussion – no code implantation)
+  -	Azure Service Bus/Azure Storage Queue implementation
 2.	Pub-Sub Messaging
-a)	Patterns
-b)	Integration Events
-c)	Azure Service Bus – Topics Implementation
-d)	Azure Event Grid implementation
-e)	Real-time push notification with Azure SignalR Service implementation
+  -	Patterns
+  -	Integration Events
+  -	Azure Service Bus – Topics Implementation
+  -	Azure Event Grid implementation
+  -	Real-time push notification with Azure SignalR Service implementation
 
-V.	Distributed Data
-A.	Data storage in the cloud
-B.	Common data patterns in Cloud-Native 
+## V.	Distributed Data
+
+### A.	Data storage in the cloud
+
+### B.	Common data patterns in Cloud-Native 
+
 1.	Localized read models 
 2.	Transactional support
-a)	Lack of support for distributed transactions
-b)	Saga Pattern discussion (Discussion – no code implantation)
+  -	Lack of support for distributed transactions
+  -	Saga Pattern discussion (Discussion – no code implantation)
 3.	Eventual vs. Immediate consistency
 4.	CQRS Pattern
 
-C.	Relational vs. NoSql Data Stores
+### C.	Relational vs. NoSql Data Stores
+
 1.	Azure SQL DB/Managed Instances – Catalog API Service
 2.	Cosmos DB
 3.	Cosmos DB
-a)	Discussion
-b)	Mongo Provider – Marketing API Service
+  -	Discussion
+  -	Mongo Provider – Marketing API Service
 4.	Azure Storage – Catalog API Service
 5.	REDIS managed service – Basket API Service
 
-VI.	Monitoring and Health 
-A.	Observability patterns
-B.	Logging – Serilog – Elastic Stack implementation from Azure
-C.	Monitoring in Azure Kubernetes Services
-D.	Application Insights
-E.	Azure Monitor
+## VI.	Monitoring and Health 
+
+### A.	Observability patterns
+
+### B.	Logging – Serilog – Elastic Stack implementation from Azure
+
+### C.	Monitoring in Azure Kubernetes Services
+
+### D.	Application Insights
+
+### E.	Azure Monitor
+
 1.	What is Azure Monitor
 2.	What does it collect
 3.	Working with dashboard, alerts, views and Power BI
 4.	Azure Monitor for Containers
-F.	Log Analytics
 
-VII.	Resiliency 
-A.	Application resiliency patterns
-B.	Cloud resilience - Explore resiliency features built-into various Azure services
-C.	Health monitoring
-D.	Automated Healing
-E.	Service Mesh on the horizon
+### F.	Log Analytics
+
+## VII.	Resiliency 
+
+### A.	Application resiliency patterns
+
+### B.	Cloud resilience - Explore resiliency features built-into various Azure services
+
+### C.	Health monitoring
+
+### D.	Automated Healing
+
+### E.	Service Mesh on the horizon
+
 1.	What is it?
 2.	The Sidecar pattern
 3.	Implementations
-a)	Istio
-b)	Envoy
-c)	Consul
-d)	Linkerd2
-F.	gRPC
+  -	Istio
+  -	Envoy
+  -	Consul
+  -	Linkerd2
+
+### F.	gRPC
 
 
 VIII.	Scaling and High Availability
