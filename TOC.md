@@ -1,12 +1,15 @@
-Architecting Cloud Native .NET applications for Azure (v 0.2)
+# Architecting Cloud Native .NET applications for Azure (v 0.2)
  
-I.	What is Cloud Native?
-A.	Requirements for today's modern application
-B.	Defining cloud native
+## I.	What is Cloud Native?
+
+### A.	Requirements for today's modern application
+### B.	Defining cloud native
+
 1.	Design goals of a Cloud Native architecture
-a)	12-Factor Application methodology
-b)	Evolving to microservices
-c)	Cloud-native design principles
+
+-	12-Factor Application methodology
+-	Evolving to microservices
+-	Cloud-native design principles
 2.	Leveraging fully-managed, cloud-native services
 3.	Automation/DevOps
 C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native
