@@ -33,7 +33,7 @@
 1.	Container orchestration – AKS Implementation
 1.	Container registries – ACR Implementation
  
-## III.	Implementation of a Cloud Native App
+## III.	Implementation of a Cloud Native App (10 pages)
 
 ### A.	Introducing the eShop reference app
 
@@ -45,10 +45,14 @@
 1.	Azure Serverless (Functions and Logic Apps) implementation
   
 ## IV.	Communication Patterns
-A.	Client Communication
+
+### A.	Client Communication
+
 1.	API Gateway patterns and frameworks
-2.	Azure API Mgmt/API Serverless Mgmt implementation
-B.	Interservice Communication
+1.	Azure API Mgmt/API Serverless Mgmt implementation
+
+### B.	Interservice Communication
+
 1.	Request/Response
 a)	Patterns/Anit-patterns
 b)	Request/Reply – Sync over Async (Discussion – no code implantation)
