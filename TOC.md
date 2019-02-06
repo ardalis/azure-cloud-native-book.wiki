@@ -105,17 +105,19 @@
 
 ### F.	Log Analytics (4 pages)
 
-## VII.	Resiliency 
+## VII.	Resiliency (16 pages)
 
-### A.	Application resiliency patterns
+### A.	Application resiliency patterns (5 pages)
 
-### B.	Cloud resilience - Explore resiliency features built-into various Azure services
+1. Disaster Recovery?
 
-### C.	Health monitoring
+### B.	Cloud resilience - Explore resiliency features built-into various Azure services (3 pages)
 
-### D.	Automated Healing
+### C.	Health monitoring (2 pages)
 
-### E.	Service Mesh on the horizon
+### D.	Automated Healing (2 pages)
+
+### E.	Service Mesh on the horizon (2 pages)
 
 1.	What is it?
 2.	The Sidecar pattern
@@ -125,7 +127,7 @@
   -	Consul
   -	Linkerd2
 
-### F.	gRPC
+### F.	gRPC - Google RPC (2 pages)
 
 ## VIII.	Scaling and High Availability
 
