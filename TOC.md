@@ -1,0 +1,135 @@
+Architecting Cloud Native .NET applications for Azure (v 0.2)
+ 
+I.	What is Cloud Native?
+A.	Requirements for today's modern application
+B.	Defining cloud native
+1.	Design goals of a Cloud Native architecture
+a)	12-Factor Application methodology
+b)	Evolving to microservices
+c)	Cloud-native design principles
+2.	Leveraging fully-managed, cloud-native services
+3.	Automation/DevOps
+C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native
+D.	The Cloud Native Development Stack (Developer Toolbox)
+1.	Choosing an OS
+2.	.NET Core Platform
+3.	Tooling: IDE vs. Editor
+4.	Azure DevOps vs. GitHub
+5.	Team development with Azure Dev Spaces
+E.	The CNCF (Cloud Native Computing Foundation)
+
+II.	Cloud Infrastructure for Containers
+A.	Development: Containerized vs. native
+1.	Kubernetes MiniKube
+2.	Kubernetes server from Docker for Windows Desktop
+B.	Production: Containerized vs. native
+1.	Container orchestration – AKS Implementation
+2.	Container registries – ACR Implementation
+ 
+III.	Implementation of a Cloud Native App
+A.	Introducing the eShop reference app
+B.	Mapping eShop to Azure services
+C.	Hosting the eShop application
+1.	Azure Kubernetes Service implementation
+2.	Azure Serverless (Functions and Logic Apps) implementation
+  
+IV.	Communication Patterns
+A.	Client Communication
+1.	API Gateway patterns and frameworks
+2.	Azure API Mgmt/API Serverless Mgmt implementation
+B.	Interservice Communication
+1.	Request/Response
+a)	Patterns/Anit-patterns
+b)	Request/Reply – Sync over Async (Discussion – no code implantation)
+c)	Azure Service Bus/Azure Storage Queue implementation
+2.	Pub-Sub Messaging
+a)	Patterns
+b)	Integration Events
+c)	Azure Service Bus – Topics Implementation
+d)	Azure Event Grid implementation
+e)	Real-time push notification with Azure SignalR Service implementation
+
+V.	Distributed Data
+A.	Data storage in the cloud
+B.	Common data patterns in Cloud-Native 
+1.	Localized read models 
+2.	Transactional support
+a)	Lack of support for distributed transactions
+b)	Saga Pattern discussion (Discussion – no code implantation)
+3.	Eventual vs. Immediate consistency
+4.	CQRS Pattern
+
+C.	Relational vs. NoSql Data Stores
+1.	Azure SQL DB/Managed Instances – Catalog API Service
+2.	Cosmos DB
+3.	Cosmos DB
+a)	Discussion
+b)	Mongo Provider – Marketing API Service
+4.	Azure Storage – Catalog API Service
+5.	REDIS managed service – Basket API Service
+
+VI.	Monitoring and Health 
+A.	Observability patterns
+B.	Logging – Serilog – Elastic Stack implementation from Azure
+C.	Monitoring in Azure Kubernetes Services
+D.	Application Insights
+E.	Azure Monitor
+1.	What is Azure Monitor
+2.	What does it collect
+3.	Working with dashboard, alerts, views and Power BI
+4.	Azure Monitor for Containers
+F.	Log Analytics
+
+VII.	Resiliency 
+A.	Application resiliency patterns
+B.	Cloud resilience - Explore resiliency features built-into various Azure services
+C.	Health monitoring
+D.	Automated Healing
+E.	Service Mesh on the horizon
+1.	What is it?
+2.	The Sidecar pattern
+3.	Implementations
+a)	Istio
+b)	Envoy
+c)	Consul
+d)	Linkerd2
+F.	gRPC
+
+
+VIII.	Scaling and High Availability
+A.	Application scalability patterns
+B.	X-, Y- and Z-Axis Scaling for Microservice app
+C.	Caching options in Azure
+D.	CDNs in Azure
+E.	Load Balancing In Azure
+F.	Explore scalability features built-into various Azure services
+
+IX.	Identity
+A.	Identity in the Cloud
+B.	Azure Active Directory
+C.	SAS-Token security – delegated access to Azure resources
+
+X.	Security
+A.	Azure security for Clout Native apps
+B.	Azure Virtual Networks - Discussion
+C.	Network Security Groups - Discussion
+D.	RBAC for restricting access to Azure resources
+E.	Azure Key Vault for securing secrets
+F.	Encryption in transit/at rest on Azure resources
+
+XI.	Automation
+A.	Azure DevOps
+B.	CI/CD pipelines
+C.	Infrastructure as code
+1.	Discussion
+2.	Terraform
+3.	ARM
+D.	Cloud Native Application Bundle (CNAB)
+
+XII.	Extending Cloud Native Apps (Optional Chapter)
+A.	AI
+B.	ML
+C.	Cognitive Services
+D.	BOTs
+
+
