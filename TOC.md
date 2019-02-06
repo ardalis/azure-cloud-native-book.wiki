@@ -44,7 +44,7 @@
 1.	Azure Kubernetes Service implementation
 1.	Azure Serverless (Functions and Logic Apps) implementation
   
-## IV.	Communication Patterns
+## IV.	Communication Patterns (25 pages)
 
 ### A.	Client Communication
 
@@ -64,11 +64,11 @@
   -	Azure Event Grid implementation
   -	Real-time push notification with Azure SignalR Service implementation
 
-## V.	Distributed Data
+## V.	Distributed Data (15-20 pages)
 
-### A.	Data storage in the cloud
+### A.	Data storage in the cloud (overview) (5 pages)
 
-### B.	Common data patterns in Cloud-Native 
+### B.	Common data patterns in Cloud-Native (reference eShop books) (5 pages)
 
 1.	Localized read models 
 2.	Transactional support
@@ -77,34 +77,33 @@
 3.	Eventual vs. Immediate consistency
 4.	CQRS Pattern
 
-### C.	Relational vs. NoSql Data Stores
+### C.	Relational vs. NoSql Data Stores (5-10 pages)
 
 1.	Azure SQL DB/Managed Instances – Catalog API Service
-2.	Cosmos DB
 3.	Cosmos DB
   -	Discussion
   -	Mongo Provider – Marketing API Service
 4.	Azure Storage – Catalog API Service
 5.	REDIS managed service – Basket API Service
 
-## VI.	Monitoring and Health 
+## VI.	Monitoring and Health (20 pages)
 
-### A.	Observability patterns
+### A.	Observability patterns (2 pages)
 
-### B.	Logging – Serilog – Elastic Stack implementation from Azure
+### B.	Logging – Serilog – Elastic Stack implementation from Azure (5 pages)
 
-### C.	Monitoring in Azure Kubernetes Services
+### C.	Monitoring in Azure Kubernetes Services (2 pages)
 
-### D.	Application Insights
+### D.	Application Insights (2 pages)
 
-### E.	Azure Monitor
+### E.	Azure Monitor (5 pages)
 
 1.	What is Azure Monitor
 2.	What does it collect
 3.	Working with dashboard, alerts, views and Power BI
 4.	Azure Monitor for Containers
 
-### F.	Log Analytics
+### F.	Log Analytics (4 pages)
 
 ## VII.	Resiliency 
 
