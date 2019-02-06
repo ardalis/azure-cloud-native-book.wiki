@@ -157,33 +157,45 @@
 
 ### C.	SAS-Token security – delegated access to Azure resources (4 pages)
 
-## X. Security
+## X. Security (15 pages)
 
-### A.	Azure security for Clout Native apps
+### A.	Azure security for Cloud Native apps (5 pages)
 
-### B.	Azure Virtual Networks - Discussion
+### B.	Azure Virtual Networks - Discussion (2 pages)
 
-### C.	Network Security Groups - Discussion
+### C.	Network Security Groups - Discussion (2 pages)
 
-### D.	RBAC for restricting access to Azure resources
+### D.	RBAC for restricting access to Azure resources (2 pages)
 
-### E.	Azure Key Vault for securing secrets
+### E.	Azure Key Vault for securing secrets (2 pages)
 
-### F.	Encryption in transit/at rest on Azure resources
+### F.	Encryption in transit/at rest on Azure resources (2 pages)
 
-XI.	Automation
-A.	Azure DevOps
-B.	CI/CD pipelines
-C.	Infrastructure as code
+## XI. Automation (19 pages)
+
+### A.	Azure DevOps (5 pages)
+
+1. Source control
+1. Task management
+
+### B.	CI/CD pipelines (5 pages)
+
+### C.	Infrastructure as code (5 pages)
+
 1.	Discussion
 2.	Terraform
 3.	ARM
-D.	Cloud Native Application Bundle (CNAB)
 
-XII.	Extending Cloud Native Apps (Optional Chapter)
-A.	AI
-B.	ML
-C.	Cognitive Services
-D.	BOTs
+### D.	Cloud Native Application Bundle (CNAB) (4 pages)
+
+## XII. Extending Cloud Native Apps (Optional Chapter) (8 pages)
+
+### A.	AI
+
+### B.	ML
+
+### C.	Cognitive Services
+
+### D.	BOTs
 
 
