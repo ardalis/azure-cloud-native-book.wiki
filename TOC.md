@@ -2,6 +2,8 @@
  
 ## I.	What is Cloud Native? (40-50 pages)
 
+!NOTE: Break this up into 2-3 chapters.
+
 ### A.	Requirements for today's modern application (2 pages)
 ### B.	Defining cloud native (20-30 pages)
 1.	Design goals of a Cloud Native architecture
