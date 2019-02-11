@@ -17,8 +17,9 @@
 1.	Choosing an OS
 2.	.NET Core Platform
 3.	Tooling: IDE vs. Editor
-4.	Azure DevOps vs. GitHub
-5.	Team development with Azure Dev Spaces
+4.	Source control in GitHub
+5.	CI/CD in Azure DevOps
+6.	Microservice team development with Azure Dev Spaces
 ### E.	The CNCF (Cloud Native Computing Foundation) (1 page)
 
 ## II.	Cloud Infrastructure for Containers (10 pages)
