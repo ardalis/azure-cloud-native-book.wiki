@@ -24,7 +24,7 @@
 
 ## II.	Cloud Infrastructure for Containers (10 pages)
 
-### A.	Development: Containerized vs. native (5 pages)
+### A.	Development: Containerized vs. Processed-Based  (5 pages)
 
 1.	Kubernetes MiniKube
 1.	Kubernetes server from Docker for Windows Desktop
