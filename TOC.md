@@ -9,6 +9,8 @@
 ### B.	Defining cloud native (20-30 pages)
 1.	Evolving to microservices
 2.      Leveraging fully-managed, cloud-native services
+
+2.      
 3.      Cloud-native design principles
 4.      Automation/DevOps
 	
