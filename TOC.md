@@ -10,9 +10,9 @@
 
 1.	Evolving to microservices
   -	(Include 12-Factor Application methodology)
-1.	Leveraging fully-managed, cloud-native services
-1.	Cloud-native design principles
-1.	Automation/DevOps
+2.	Leveraging fully-managed, cloud-native services
+3.	Cloud-native design principles
+4.	Automation/DevOps
  
 ### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native (5 pages)
 
