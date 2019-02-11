@@ -9,24 +9,11 @@
 ### B.	Defining cloud native (20-30 pages)
 
 1.	Evolving to microservices
+  -	(Include 12-Factor Application methodology)
 1.	Leveraging fully-managed, cloud-native services
 1.	Cloud-native design principles
 1.	Automation/DevOps
-
-
-1.	
-2.      
-
-2.      
-3.      
-4.      
-	
-12-Factor Application methodology (10 pages?)
-  -	Leveraging fully-managed, cloud-native services
-  -	
-1.	
-1.	
-
+ 
 ### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native (5 pages)
 
 ### D.	The Cloud Native Development Stack (Developer Toolbox) (10 pages)
