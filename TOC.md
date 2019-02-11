@@ -9,15 +9,17 @@
 ### B.	Defining cloud native (20-30 pages)
 
 1.	Evolving to microservices
-1.	Container registries – ACR Implementation
+1.	Leveraging fully-managed, cloud-native services
+1.	Cloud-native design principles
+1.	Automation/DevOps
 
 
 1.	
-2.      Leveraging fully-managed, cloud-native services
+2.      
 
 2.      
-3.      Cloud-native design principles
-4.      Automation/DevOps
+3.      
+4.      
 	
 12-Factor Application methodology (10 pages?)
   -	Leveraging fully-managed, cloud-native services
