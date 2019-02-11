@@ -7,6 +7,11 @@
 
 ### A.	Requirements for today's modern application (2 pages)
 ### B.	Defining cloud native (20-30 pages)
+
+1.	Container orchestration – AKS Implementation
+1.	Container registries – ACR Implementation
+
+
 1.	Evolving to microservices
 2.      Leveraging fully-managed, cloud-native services
 
