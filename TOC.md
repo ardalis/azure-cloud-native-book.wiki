@@ -5,7 +5,8 @@
 ### B.	Defining cloud native (10 pages)
 
 1.	Building in the cloud
-2.      Evolving to a Microservices architecture 	
+2.	Evolving to a Microservices architecture
+2.       	
   -	(Include 12-Factor Application principles)
 3.	Leveraging fully-managed, cloud-native services
 4.	Cloud-native design principles
