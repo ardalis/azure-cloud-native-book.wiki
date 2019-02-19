@@ -57,11 +57,11 @@
 
 ## IV.	Communication Patterns (25 pages)
 
-### A.	Client Communication
-
-1.	API Gateway patterns and frameworks
-1.	Azure API Mgmt/API Serverless Mgmt implementation
-
+### A.	API Gateway
+*       (Explain as "Single Facade for your back-end Microservices)
+1.	Azure API Management 
+*       (When to use and explore it's feature set, espeically for customers and partners)
+2.	Ocelet project 
 ### B.	Interservice Communication
 
 1.	Request/Response
