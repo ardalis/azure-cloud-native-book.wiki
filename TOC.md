@@ -126,32 +126,6 @@
 
 ---
 
-
-
-
-
-
-## VI.	Monitoring and Health (20 pages)
-
-### A.	Observability patterns (2 pages)
-
-### B.	Logging – Serilog – Elastic Stack implementation from Azure (5 pages)
-
-### C.	Monitoring in Azure Kubernetes Services (2 pages)
-
-### D.	Application Insights (2 pages)
-
-### E.	Azure Monitor (5 pages)
-
-1.	What is Azure Monitor
-2.	What does it collect
-3.	Working with dashboard, alerts, views and Power BI
-4.	Azure Monitor for Containers
-
-### F.	Log Analytics (4 pages)
-
----
-
 ## VII.	Resiliency (16 pages)
 
 ### A.	Application resiliency patterns (5 pages)
@@ -175,6 +149,29 @@
   -	Linkerd2
 
 ### F.	gRPC - Google RPC (2 pages)
+
+---
+
+## VI.	Monitoring and Health (20 pages)
+
+### A.	Observability patterns (2 pages)
+
+### B.	Logging – Serilog – Elastic Stack implementation from Azure (5 pages)
+
+### C.	Monitoring in Azure Kubernetes Services (2 pages)
+
+### D.	Application Insights (2 pages)
+
+### E.	Azure Monitor (5 pages)
+
+1.	What is Azure Monitor
+2.	What does it collect
+3.	Working with dashboard, alerts, views and Power BI
+4.	Azure Monitor for Containers
+
+### F.	Log Analytics (4 pages)
+
+---
 
 ---
 
