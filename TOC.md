@@ -4,9 +4,9 @@
 ### A.	Requirements for today's modern application (2 pages)
 ### B.	Defining cloud native (10 pages)
 
-1.	Evolving to a microservices architecture
-  -	(Include 12-Factor Application methodology)
-2.	Building in the cloud
+1.	Building in the cloud
+2.      Evolving to a Microservices architecture 	
+  -	(Include 12-Factor Application principles)
 3.	Leveraging fully-managed, cloud-native services
 4.	Cloud-native design principles
 5.	Automation/DevOps
