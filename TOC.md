@@ -99,10 +99,37 @@
 *       (Mongo Provider – Marketing API Service)
 4.	Azure Storage – Catalog API Service
 
-### C.	Caching (2 pages)
+### C.	Caching In Azure(2 pages)
 1.	REDIS managed service – Basket API Service
+2.	CDNs in Azure 
 
 ---
+
+## VII. Scaling and High Availability (15 pages)
+
+### A.	Application Scalability patterns (2 pages)
+
+1. Scaling up
+2. Scaling out
+
+### B.	X-, Y- and Z-Axis Scaling for Microservice app (2 pages)
+
+### E.	Load Balancing In Azure (3 pages)
+
+1. Level 4 vs. Level 7 Load Balancing
+2. Azure Load Balancer
+2. Azure Application Gateway
+
+### F.	Explore scalability features built-into various Azure services (10 pages)
+*       (Scalibility in Azure Functions)
+*       (Scalibility in AKS)
+
+---
+
+
+
+
+
 
 ## VI.	Monitoring and Health (20 pages)
 
@@ -151,25 +178,6 @@
 
 ---
 
-## VIII. Scaling and High Availability (22 pages)
-
-### A.	Application scalability patterns (2 pages)
-
-1. Up
-1. Out
-
-### B.	X-, Y- and Z-Axis Scaling for Microservice app (2 pages)
-
-### C.	Caching options in Azure (4 pages)
-
-### D.	CDNs in Azure (2 pages)
-
-### E.	Load Balancing In Azure (2 pages)
-
-1. Level 4
-1. Level 7 
-
-### F.	Explore scalability features built-into various Azure services (10 pages)
 
 ---
 
@@ -215,3 +223,4 @@
 3.	ARM
 
 ### D.	Cloud Native Application Bundle (CNAB) (4 pages)
+
