@@ -46,11 +46,12 @@
 ### A.	Introducing the eShop reference app
 
 ### B.	Mapping eShop to Azure services
+*       (Overview of the Azure managed services that are consumed by eShop)
 
 ### C.	Hosting the eShop application
 
 1.	Azure Kubernetes Service implementation
-1.	Azure Serverless (Functions and Logic Apps) implementation
+2.	Azure Serverless (Functions and Logic Apps) implementation
   
 ---
 
