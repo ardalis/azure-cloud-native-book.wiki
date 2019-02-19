@@ -90,14 +90,14 @@
 *       (Lack of support for distributed transactions - Saga Pattern discussion)
 4.	Eventual vs. Immediate consistency
 5.	CQRS Pattern
-6.	Relational vs. NoSql Data Stores
 
 ### B.	Data Storage in Azure(10 pages)
-1.	Azure SQL DB/Managed Instances – Catalog API Service
-2.	Cosmos DB
+1.	Discussion: Relational vs. NoSql Stores
+2.	Azure SQL DB/Managed Instances – Catalog API Service
+3.	Cosmos DB
 *       (Consistency models and providers)
 *       (Mongo Provider – Marketing API Service)
-3.	Azure Storage – Catalog API Service
+4.	Azure Storage – Catalog API Service
 
 ### C.	Caching (2 pages)
 1.	REDIS managed service – Basket API Service
