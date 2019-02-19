@@ -10,6 +10,7 @@
 4.	Cloud-native design principles
 *       (Brief coverage of 12-Factor Application principles)
 5.	Automation/DevOps
+*       (Brief coverage of 12-Factor Application principles)
 *  	(Emphasis on integrating GitHub for SCM and Azure DevOps for CI/CS) 
 ### C.	Candidate apps for Cloud Native (2 pages)
 
