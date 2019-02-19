@@ -25,16 +25,16 @@
 
 ---
 
-## II.	Containerizing Cloud Native .NET applications (10 pages)
+## II.	Containerizing Cloud Native .NET applications (11 pages)
 
-### A.	When to use containers and orchestrators  (5 pages)
+### A.	When to use containers and orchestrators  (3 pages)
 *       (Include coverage of Docker Desktop and Visual Studio Docker tooling)
 *       (Short mention of Kubernetes Minikube and Kubernetes Server from Docker Desktop)
-### B.	When to use Serverless Functions  (5 pages)
+### B.	When to use Serverless Functions  (2 pages)
 *       (Briefly cover container support for Azure Functions)
-### C.	When to combine both approaches  (5 pages)
+### C.	When to combine both approaches  (1 pages)
 *       (Complex Microservice apps deployed in K8s extended by Azure Functions)
-### D.	Implementing Containers in Azure
+### D.	Implementing Containers in Azure (5 pages)
 1.	Container registries – ACR Implementation
 2.	Container orchestration - AKS Implementaton
 3.	Microservice development with Azure Dev Spaces
