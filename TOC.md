@@ -55,9 +55,9 @@
   
 ---
 
-## IV.	Communication Patterns (21 pages)
+## IV.	Communication Patterns (20 pages)
 
-### A.	API Gateway (6 pages)
+### A.	API Gateway (5 pages)
 *       (Explain as "Single Facade for your back-end Microservices)
 1.	Azure API Management 
 *       (When to use and explore it's feature set, espeically for customers and partners)
@@ -80,29 +80,28 @@
 
 ---
 
-## V.	Distributed Data (15-20 pages)
+## V.	Distributed Data (17 pages)
 
-### A.	Data storage in the cloud (overview) (5 pages)
+### A.	Cloud Native Data Patterns (reference eShop books) (5 pages)
 
-### B.	Common data patterns in Cloud-Native (reference eShop books) (5 pages)
+1.	Cross-service queries 
+2.	Localized read models 
+3.	Transactional support
+*       (Lack of support for distributed transactions - Saga Pattern discussion)
+4.	Eventual vs. Immediate consistency
+5.	CQRS Pattern
 
-1.	Localized read models 
-2.	Transactional support
-  -	Lack of support for distributed transactions
-  -	Saga Pattern discussion (Discussion – no code implantation)
-3.	Eventual vs. Immediate consistency
-4.	CQRS Pattern
-
-### C.	Relational vs. NoSql Data Stores (5-10 pages)
-
-1.	Azure SQL DB/Managed Instances – Catalog API Service
+### B.	Data Storage in Azure(10 pages)
+1.	Relational vs. NoSql Data Stores
+2.	Azure SQL DB/Managed Instances – Catalog API Service
 3.	Cosmos DB
-  -	Discussion
-  -	Mongo Provider – Marketing API Service
+*       (Consistency models and providers)
+*       (Mongo Provider – Marketing API Service)
 4.	Azure Storage – Catalog API Service
 
-### C.	Caching (5-10 pages)
+### C.	Caching (2 pages)
 1.	REDIS managed service – Basket API Service
+
 ---
 
 ## VI.	Monitoring and Health (20 pages)
