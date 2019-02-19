@@ -126,33 +126,39 @@
 
 ---
 
-## VII.	Resiliency (16 pages)
+## VIII.	Resiliency (15 pages)
 
 ### A.	Application resiliency patterns (5 pages)
+1.	Discussion of application resiliency
+2.	Implementation: Polly including 2.1 support - refer to eShop book
 
 1. Disaster Recovery?
 
-### B.	Cloud resilience - Explore resiliency features built-into various Azure services (3 pages)
+### B.	Cloud resilience -  (4 pages)
+*       (Explore resiliency features built-into various Azure services, such as Service Bus, Event Grid and Storage)
 
-### C.	Health monitoring (2 pages)
-
-### D.	Automated Healing (2 pages)
-
-### E.	Service Mesh on the horizon (2 pages)
-
-1.	What is it?
-2.	The Sidecar pattern
-3.	Implementations
+### C.	Resilient Communications (4 pages)
+1.	What is Service Mesh?
+2.	Implementations
+*       (Discuss Sidecar pattern)
   -	Istio
   -	Envoy
   -	Consul
   -	Linkerd2
 
-### F.	gRPC - Google RPC (2 pages)
+### D.	gRPC - Google RPC (2 pages)
 
 ---
 
 ## VI.	Monitoring and Health (20 pages)
+
+
+### C.	Health monitoring (2 pages)
+
+### D.	Automated Healing (2 pages)
+
+
+
 
 ### A.	Observability patterns (2 pages)
 
