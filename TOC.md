@@ -101,6 +101,8 @@
 4.	Azure Storage – Catalog API Service
 5.	REDIS managed service – Basket API Service
 
+---
+
 ## VI.	Monitoring and Health (20 pages)
 
 ### A.	Observability patterns (2 pages)
@@ -119,6 +121,8 @@
 4.	Azure Monitor for Containers
 
 ### F.	Log Analytics (4 pages)
+
+---
 
 ## VII.	Resiliency (16 pages)
 
@@ -144,6 +148,8 @@
 
 ### F.	gRPC - Google RPC (2 pages)
 
+---
+
 ## VIII. Scaling and High Availability (22 pages)
 
 ### A.	Application scalability patterns (2 pages)
@@ -164,6 +170,8 @@
 
 ### F.	Explore scalability features built-into various Azure services (10 pages)
 
+---
+
 ## IX.	Identity (8 pages)
 
 ### A.	Identity in the Cloud (2 pages)
@@ -171,6 +179,8 @@
 ### B.	Azure Active Directory (2 pages)
 
 ### C.	SAS-Token security – delegated access to Azure resources (4 pages)
+
+---
 
 ## X. Security (15 pages)
 
@@ -185,6 +195,8 @@
 ### E.	Azure Key Vault for securing secrets (2 pages)
 
 ### F.	Encryption in transit/at rest on Azure resources (2 pages)
+
+---
 
 ## XI. Automation (19 pages)
 
@@ -202,15 +214,3 @@
 3.	ARM
 
 ### D.	Cloud Native Application Bundle (CNAB) (4 pages)
-
-## XII. Extending Cloud Native Apps (Optional Chapter) (8 pages)
-
-### A.	AI
-
-### B.	ML
-
-### C.	Cognitive Services
-
-### D.	BOTs
-
-
