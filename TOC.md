@@ -55,25 +55,29 @@
   
 ---
 
-## IV.	Communication Patterns (25 pages)
+## IV.	Communication Patterns (21 pages)
 
-### A.	API Gateway
+### A.	API Gateway (6 pages)
 *       (Explain as "Single Facade for your back-end Microservices)
 1.	Azure API Management 
 *       (When to use and explore it's feature set, espeically for customers and partners)
 2.	Ocelet project 
-### B.	Interservice Communication
 
-1.	Request/Response
-  -	Patterns/Anti-patterns
-  -	Request/Reply – Sync over Async (Discussion – no code implantation)
-  -	Azure Service Bus/Azure Storage Queue implementation
+### B.	Interservice Communication (15 pages)
+
+1.	Request/Response Messaging
+*       (Brief coverage of the pattern/anti-pattern characteristics)
+*       (Might mention Request/Reply - Sync over Async)
+  -	Azure Storage Queue implementation
+  -	Azure Service Bus implementation
 2.	Pub-Sub Messaging
   -	Patterns
   -	Integration Events
   -	Azure Service Bus – Topics Implementation
   -	Azure Event Grid implementation
   -	Real-time push notification with Azure SignalR Service implementation
+
+---
 
 ## V.	Distributed Data (15-20 pages)
 
