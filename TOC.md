@@ -4,12 +4,11 @@
 ### A.	Requirements for today's modern application (2 pages)
 ### B.	Defining cloud native (10 pages)
 
-1.	Building in the cloud
+1.	Building applications in the cloud
 2.	Evolving to a Microservices architecture
-2.       	
-  -	(Include 12-Factor Application principles)
 3.	Leveraging fully-managed, cloud-native services
 4.	Cloud-native design principles
+  -	(Brief coverage of 12-Factor Application principles)
 5.	Automation/DevOps
  
 ### C.	Tradeoffs: Benefits, challenges and candidate apps for Cloud Native (3 pages)
