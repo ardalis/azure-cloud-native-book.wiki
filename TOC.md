@@ -66,8 +66,8 @@
 ### B.	Interservice Communication (15 pages)
 
 1.	Request/Response Messaging
-*       (Brief coverage of the pattern/anti-pattern characteristics)
-*       (Might mention Request/Reply - Sync over Async)
+*       (When appropriate to implement)
+*       (Mention Aggregator Pattern and Request/Reply - Sync over Async)
   -	Azure Storage Queue implementation
   -	Azure Service Bus implementation
 2.	Pub-Sub Messaging
@@ -99,8 +99,9 @@
   -	Discussion
   -	Mongo Provider – Marketing API Service
 4.	Azure Storage – Catalog API Service
-5.	REDIS managed service – Basket API Service
 
+### C.	Caching (5-10 pages)
+1.	REDIS managed service – Basket API Service
 ---
 
 ## VI.	Monitoring and Health (20 pages)
