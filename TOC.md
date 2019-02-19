@@ -67,12 +67,13 @@
 
 1.	Request/Response Messaging
 *       (When appropriate to implement)
-*       (Mention Aggregator Pattern and Request/Reply - Sync over Async)
+*       (Mention Aggregator Pattern)
+2.	Notification and Request/Async Response Messaging
+*       (Mention Request/Reply - Sync over Async)
   -	Azure Storage Queue implementation
   -	Azure Service Bus implementation
-2.	Pub-Sub Messaging
-  -	Patterns
-  -	Integration Events
+3.	Pub-Sub Messaging
+*       (Patterns and Integration Events)
   -	Azure Service Bus – Topics Implementation
   -	Azure Event Grid implementation
   -	Real-time push notification with Azure SignalR Service implementation
