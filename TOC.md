@@ -52,6 +52,8 @@
 1.	Azure Kubernetes Service implementation
 1.	Azure Serverless (Functions and Logic Apps) implementation
   
+---
+
 ## IV.	Communication Patterns (25 pages)
 
 ### A.	Client Communication
