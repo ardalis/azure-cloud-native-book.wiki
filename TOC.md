@@ -23,6 +23,8 @@
 6.	Microservice team development with Azure Dev Spaces
 ### E.	The CNCF (Cloud Native Computing Foundation) (1 page)
 
+---
+
 ## II.	Cloud Infrastructure for Containers (10 pages)
 
 ### A.	Development: Containerized vs. Processed-Based  (5 pages)
