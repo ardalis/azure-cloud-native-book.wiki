@@ -147,13 +147,13 @@
 *       (Briefly mention Envoy, Consul, Linkerd2)
 
 2.	Istio 
-*       (Discuss Sidecar pattern)
+*       (Include Sidecar pattern)
 
 ### D.	gRPC - Google RPC (2 pages)
 
 ---
 
-## VI.	Monitoring and Health (16 pages)
+## VIII.	Monitoring and Health (12 pages)
 
 ### A.	Observability patterns (2 pages)
 
@@ -163,7 +163,7 @@
 
 ### D.	Application Insights (2 pages)
 
-### E.	Azure Monitor (4 pages)
+### E.	Azure Monitor (2 pages)
 
 1.	What is Azure Monitor
 2.	What does it collect
