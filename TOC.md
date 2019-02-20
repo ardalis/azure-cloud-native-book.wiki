@@ -59,10 +59,11 @@
 ## IV.	Communication Patterns (20 pages)
 
 ### A.	API Gateway (5 pages)
-*       (Explain as "Single Facade for your back-end Microservices)
+*       (Explain as "Single Facade" for your back-end Microservices)
 1.	Azure API Management 
-*       (When to use and explore it's feature set, espeically for customers and partners)
+*       (When to use and explore it's feature set, especially for customers and partners)
 2.	Ocelet project 
+*       (Open-source gateway for simple microservice applicaitons)
 
 ### B.	Interservice Communication (15 pages)
 
@@ -70,25 +71,25 @@
 *       (When appropriate to implement)
 *       (Mention Aggregator Pattern)
 2.	Notification and Request/Async Response Messaging
-*       (Mention Request/Reply - Sync over Async)
+*       (Include Request/Reply - Sync over Async)
   -	Azure Storage Queue implementation
   -	Azure Service Bus implementation
 3.	Pub-Sub Messaging
-*       (Patterns and Integration Events)
+*       (Pattern and Integration Events)
   -	Azure Service Bus – Topics Implementation
   -	Azure Event Grid implementation
   -	Real-time push notification with Azure SignalR Service implementation
 
 ---
 
-## V.	Distributed Data (17 pages)
+## V.	Distributed Data (20 pages)
 
-### A.	Cloud Native Data Patterns (reference eShop books) (5 pages)
+### A.	Cloud Native Data Patterns (reference eShop book) (8 pages)
 
 1.	Cross-service queries 
 2.	Localized read models 
 3.	Transactional support
-*       (Lack of support for distributed transactions - Saga Pattern discussion)
+*       (Emulating distributed transactions with Saga Pattern discussion)
 4.	Eventual vs. Immediate consistency
 5.	CQRS Pattern
 
@@ -106,7 +107,7 @@
 
 ---
 
-## VII. Scaling and High Availability (15 pages)
+## VI. Scaling and High Availability (15 pages)
 
 ### A.	Application Scalability patterns (2 pages)
 
