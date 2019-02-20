@@ -126,24 +126,26 @@
 
 ---
 
-## VIII.	Resiliency (15 pages)
+## VIII.	Resiliency (16 pages)
 
 ### A.	Application resiliency patterns (5 pages)
 1.	Discussion of application resiliency
-2.	Implementation: Polly including 2.1 support - refer to eShop book
-3.	Automated Healing
+2.	Polly framework - point out (IHttpClientFactory) 2.1 support - refer to eShop book
+3.	Retry logic in Ocelet (Circuit Breaker and Retry(??))
+4.	Retry logic in EF Core
+5.	Automated Healing
 
 ### B.	Cloud Infrastructure resilience -  (4 pages)
-*       (Explore resiliency features built-into various Azure services, such as Service Bus, Event Grid and Storage)
+1.	Azure API Management
+2.	Azure Service Bus
+3.	Azure Event Grid
+4.	Azure Storage
 
-### C.	Resilient Communications (4 pages)
+### C.	Resilient Communications (5 pages)
 1.	What is Service Mesh?
-2.	Implementations
 *       (Discuss Sidecar pattern)
-  -	Istio
-  -	Envoy
-  -	Consul
-  -	Linkerd2
+*       (Briefly mention Envoy, Consul, Linkerd2)
+2.	Istio 
 
 ### D.	gRPC - Google RPC (2 pages)
 
