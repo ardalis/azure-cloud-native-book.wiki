@@ -1,6 +1,6 @@
 # Architecting Cloud Native .NET applications for Azure (v 0.2)
  
-## I.	Introduction to Cloud Native Applications (25 pages)
+## I.	Introduction to Cloud Native Applications (23 pages)
 ### A.	Requirements for today's modern application (2 pages)
 ### B.	Defining cloud native (10 pages)
 
@@ -21,11 +21,12 @@
 4.	Source control in GitHub
 5.	CI/CD in Azure DevOps
 6.	Microservice team development with Azure Dev Spaces
+
 ### E.	The CNCF (Cloud Native Computing Foundation) (1 page)
 
 ---
 
-## II.	Containerizing Cloud Native .NET applications (11 pages)
+## II.	Containerizing Cloud Native .NET applications (12 pages)
 
 ### A.	When to use containers and orchestrators  (3 pages)
 *       (Include coverage of Docker Desktop and Visual Studio Docker tooling)
@@ -34,14 +35,14 @@
 *       (Briefly cover container support for Azure Functions)
 ### C.	When to combine both approaches  (1 pages)
 *       (Complex Microservice apps deployed in K8s extended by Azure Functions)
-### D.	Implementing Containers in Azure (5 pages)
+### D.	Implementing Containers in Azure (6 pages)
 1.	Container registries – ACR Implementation
 2.	Container orchestration - AKS Implementaton
 3.	Microservice development with Azure Dev Spaces
 
 ---
  
-## III.	Implementation of a Cloud Native App (10 pages)
+## III.	Implementing a Cloud Native App (10 pages)
 
 ### A.	Introducing the eShop reference app
 
