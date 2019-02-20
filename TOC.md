@@ -107,28 +107,27 @@
 
 ---
 
-## VI. Scaling and High Availability (15 pages)
+## VI. Scaling and High Availability (10 pages)
 
 ### A.	Application Scalability patterns (2 pages)
 
 1. Scaling up
 2. Scaling out
+3. X-, Y- and Z-Axis Scaling
 
-### B.	X-, Y- and Z-Axis Scaling for Microservice app (2 pages)
-
-### E.	Load Balancing In Azure (3 pages)
+### B.	Load Balancing In Azure (3 pages)
 
 1. Level 4 vs. Level 7 Load Balancing
 2. Azure Load Balancer
 2. Azure Application Gateway
 
-### F.	Explore scalability features built-into various Azure services (10 pages)
+### C.	Explore scalability features built-into various Azure services (5 pages)
 *       (Scalibility in Azure Functions)
 *       (Scalibility in AKS)
 
 ---
 
-## VIII.	Resiliency (16 pages)
+## VII.	Resiliency (16 pages)
 
 ### A.	Application resiliency patterns (5 pages)
 1.	Discussion of application resiliency
@@ -145,9 +144,10 @@
 
 ### C.	Resilient Communications (5 pages)
 1.	What is Service Mesh?
-*       (Discuss Sidecar pattern)
 *       (Briefly mention Envoy, Consul, Linkerd2)
+
 2.	Istio 
+*       (Discuss Sidecar pattern)
 
 ### D.	gRPC - Google RPC (2 pages)
 
