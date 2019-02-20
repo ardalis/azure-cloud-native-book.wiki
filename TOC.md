@@ -1,6 +1,6 @@
 # Architecting Cloud Native .NET applications for Azure (v 0.2)
  
-## I.	Introduction to Cloud Native Applications (23 pages)
+## I.	Introduction to Cloud Native Applications (25 pages)
 ### A.	Requirements for today's modern application (2 pages)
 ### B.	Defining cloud native (10 pages)
 
