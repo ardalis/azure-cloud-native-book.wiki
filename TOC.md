@@ -200,12 +200,12 @@
 
 ---
 
-## XI. Automation (19 pages)
+## XI. Automation (17 pages)
 
 ### A.	Azure DevOps (5 pages)
 
 1. Source control
-1. Task management
+2. Task management
 
 ### B.	CI/CD pipelines (5 pages)
 
@@ -215,5 +215,5 @@
 2.	Terraform
 3.	ARM
 
-### D.	Cloud Native Application Bundle (CNAB) (4 pages)
+### D.	Cloud Native Application Bundle (CNAB) (2 pages)
 
