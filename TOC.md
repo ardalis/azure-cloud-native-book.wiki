@@ -131,10 +131,9 @@
 ### A.	Application resiliency patterns (5 pages)
 1.	Discussion of application resiliency
 2.	Implementation: Polly including 2.1 support - refer to eShop book
+3.	Automated Healing
 
-1. Disaster Recovery?
-
-### B.	Cloud resilience -  (4 pages)
+### B.	Cloud Infrastructure resilience -  (4 pages)
 *       (Explore resiliency features built-into various Azure services, such as Service Bus, Event Grid and Storage)
 
 ### C.	Resilient Communications (4 pages)
@@ -150,45 +149,32 @@
 
 ---
 
-## VI.	Monitoring and Health (20 pages)
-
-
-### C.	Health monitoring (2 pages)
-
-### D.	Automated Healing (2 pages)
-
-
-
+## VI.	Monitoring and Health (16 pages)
 
 ### A.	Observability patterns (2 pages)
 
-### B.	Logging – Serilog – Elastic Stack implementation from Azure (5 pages)
+### B.	Logging – Serilog – Elastic Stack implementation from Azure (2 pages)
 
 ### C.	Monitoring in Azure Kubernetes Services (2 pages)
 
 ### D.	Application Insights (2 pages)
 
-### E.	Azure Monitor (5 pages)
+### E.	Azure Monitor (4 pages)
 
 1.	What is Azure Monitor
 2.	What does it collect
 3.	Working with dashboard, alerts, views and Power BI
 4.	Azure Monitor for Containers
 
-### F.	Log Analytics (4 pages)
+### F.	Log Analytics (2 pages)
 
 ---
 
----
-
-
----
-
-## IX.	Identity (8 pages)
+## IX.	Identity (10 pages)
 
 ### A.	Identity in the Cloud (2 pages)
 
-### B.	Azure Active Directory (2 pages)
+### B.	Azure Active Directory (4 pages)
 
 ### C.	SAS-Token security – delegated access to Azure resources (4 pages)
 
