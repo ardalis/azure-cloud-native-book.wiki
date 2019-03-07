@@ -11,6 +11,7 @@
 1.	Thinking in terms of fully-managed, cloud-vendor services
 1.	Thinking in terms of cloud-native design principles
 *       (Brief coverage of 12-Factor Application principles)
+*       (Cover needs that cloud native addresses: resiliency, scalability, HR)       
 1.	Thinking in terms of Automation, DevOps and Orchestration
 *       (Emphasis on integrating GitHub for SCM and Azure DevOps for CI/CD)
 
