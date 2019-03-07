@@ -53,7 +53,7 @@
  
 ## III.	Implementing a Cloud Native App (10 pages)
 
-### A.	Introducing the eShop reference app
+### A.	Introducing the eShopOnContainers reference app
 
 ### B.	Mapping eShop to Azure services
 *       (Overview of the Azure managed services that are consumed by eShop)
@@ -61,21 +61,23 @@
 
 ### C.	Hosting the eShop application
 
-1.	Azure Kubernetes Service implementation
+1.	Kubernetes: Azure Kubernetes Service implementation, Helm deployment
+*	Development process using DevSpaces for Kubernetes (high level)
 2.	Azure Serverless (Functions and Logic Apps) implementation
-  
+
 ---
 
 ## IV.	Communication Patterns (20 pages)
 
-### A.	API Gateway (5 pages)
+### A.	API Gateway (5 pages) - Keep high level and link to details
 *       (Explain as "Single Facade" for your back-end Microservices)
 1.	Azure API Management 
-*       (When to use and explore it's feature set, especially for customers and partners)
+*       (When to use and explore its feature set, especially for customers and partners)
 2.	Ocelet project 
-*       (Open-source gateway for simple microservice applicaitons)
+*       (Open-source gateway for simple microservice applications)
+*       (Maybe better for single app)
 
-### B.	Interservice Communication (15 pages)
+### B.	Interservice Communication (10-15 pages) - probably a lot of diagrams in this section
 
 1.	Request/Response Messaging
 *       (When appropriate to implement)
@@ -92,9 +94,11 @@
 
 ---
 
-## V.	Distributed Data (20 pages)
+## V.	Distributed Data (15 pages)
 
-### A.	Cloud Native Data Patterns (reference eShop book) (8 pages)
+### A.	Cloud Native Data Patterns (reference eShopOnContainers book) (8 pages)
+
+*Be sure to cover - who owns the data? Data per microservice, or ?*
 
 1.	Cross-service queries 
 2.	Localized read models 
@@ -103,7 +107,7 @@
 4.	Eventual vs. Immediate consistency
 5.	CQRS Pattern
 
-### B.	Data Storage in Azure(10 pages)
+### B.	Data Storage in Azure (5 pages) - more of a map and just point to docs for details
 1.	Discussion: Relational vs. NoSql Stores
 2.	Azure SQL DB/Managed Instances – Catalog API Service
 3.	Cosmos DB
