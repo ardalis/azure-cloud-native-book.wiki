@@ -11,6 +11,8 @@
 5.	Thinking in terms of Automation, DevOps and Orchestration
 *       (Emphasis on integrating GitHub for SCM and Azure DevOps for CI/CD)
 
+*Note: Mention The CNCF (Cloud Native Computing Foundation) (1 page)*
+
 ### B.	Candidate apps for Cloud Native (2 pages)
 
 ### C.	The Azure Cloud Native Development Stack (3 pages)
@@ -22,7 +24,7 @@
 5.	CI/CD in Azure DevOps
 6.	Microservice team development with Azure Dev Spaces
 
-### D.	The CNCF (Cloud Native Computing Foundation) (1 page)
+
 
 ---
 
