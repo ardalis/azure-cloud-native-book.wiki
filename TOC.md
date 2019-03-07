@@ -162,7 +162,7 @@
 4.	Retry logic in EF Core
 5.	Automated Healing
 
-### B.	Cloud Infrastructure resilience -  (4 pages)
+### B.	Cloud Infrastructure resilience with Azure (4 pages)
 1.	Azure API Management
 2.	Azure Service Bus
 3.	Azure Event Grid
@@ -179,34 +179,46 @@
 
 ---
 
-## VIII.	Monitoring and Health (12 pages)
+## VIII. Monitoring and Health (12 pages)
 
 ### A.	Observability patterns (2 pages)
+
+1. Logging
+1. Monitoring
+1. Alerts
 
 ### B.	Logging – Serilog – Elastic Stack implementation from Azure (2 pages)
 
 ### C.	Monitoring in Azure Kubernetes Services (2 pages)
 
-### D.	Application Insights (2 pages)
-
-### E.	Azure Monitor (2 pages)
+### D.	Azure Monitor (2 pages)
 
 1.	What is Azure Monitor
-2.	What does it collect
+2.	What does it collect (mention Application Insights)
 3.	Working with dashboard, alerts, views and Power BI
 4.	Azure Monitor for Containers
-
-### F.	Log Analytics (2 pages)
+*Point to docs for most coverage; focus on what is important to consider for microservices/cloud native, like how to trace flow of a particular request through several microservices, for example*
+5.	Log Analytics
 
 ---
 
-## IX.	Identity (10 pages)
+## IX.	Identity (8 pages)
 
-### A.	Identity in the Cloud (2 pages)
+*Map, short paragraph, point to docs, and discuss microservice/cloudnative specifics*
 
-### B.	Azure Active Directory (4 pages)
+**How to propagate auth across several services?**
+**Mention Identity Server and when/how to use/deploy it**
 
-### C.	SAS-Token security – delegated access to Azure resources (4 pages)
+### A.	Authz in Cloud Native and Microservices (2 pages)
+
+### B.	Azure Active Directory (1 page)
+- use more for internal users
+
+### C.  Identity Server (1 page)
+- use more for public applications
+
+### D.	SAS-Token security – delegated access to Azure resources (1 page)
+*Research; remove if it's more about Azure management than application use; if it's used within the app keep it*
 
 ---
 
@@ -214,15 +226,20 @@
 
 ### A.	Azure security for Cloud Native apps (5 pages)
 
-### B.	Azure Virtual Networks - Discussion (2 pages)
+### B.	Azure Network Infrastructure (1-2 pages)
+-	Azure Virtual Networks
+-	Network Security Groups
+*Maybe add something on e.g. using virtual networks with K8s and other application infrastructure*
 
-### C.	Network Security Groups - Discussion (2 pages)
+### C.	RBAC for restricting access to Azure resources (2 pages)
+*Remove if not related to the application itself, as opposed to Azure mgmt*
 
-### D.	RBAC for restricting access to Azure resources (2 pages)
+### D.	Securing Secrets (2 pages)
+-       Azure Key Vault
+-       Docker Secrets
+-       Kubernetes
 
-### E.	Azure Key Vault for securing secrets (2 pages)
-
-### F.	Encryption in transit/at rest on Azure resources (2 pages)
+### E.	Encryption in transit/at rest on Azure resources (2 pages)
 
 ---
 
