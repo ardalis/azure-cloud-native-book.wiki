@@ -1,20 +1,19 @@
 # Architecting Cloud Native .NET applications for Azure (v 0.2)
  
 ## I.	Introduction to Cloud Native Applications (25 pages)
-### A.	Requirements for today's modern application (2 pages)
-### B.	Defining cloud native (10 pages)
+### A.	Defining cloud native (10 pages)
 
-1.	Building applications in the cloud
-2.	Evolving to a Microservices architecture
-3.	Leveraging fully-managed, cloud-native services
-4.	Cloud-native design principles
+1.	Thinking in terms of the cloud
+2.	Thinking in terms of microservices
+3.	Thinking in terms of fully-managed, cloud-vendor services
+4.	Thinking in terms of cloud-native design principles
 *       (Brief coverage of 12-Factor Application principles)
-5.	Automation/DevOps
+5.	Thinking in terms of Automation, DevOps and Orchestration
 *       (Emphasis on integrating GitHub for SCM and Azure DevOps for CI/CD)
 
-### C.	Candidate apps for Cloud Native (2 pages)
+### B.	Candidate apps for Cloud Native (2 pages)
 
-### D.	The Azure Cloud Native Development Stack (10 pages)
+### C.	The Azure Cloud Native Development Stack (10 pages)
 1.	Choosing an OS
 2.	.NET Core Platform
 3.	Tooling: IDE vs. Editor
@@ -22,7 +21,7 @@
 5.	CI/CD in Azure DevOps
 6.	Microservice team development with Azure Dev Spaces
 
-### E.	The CNCF (Cloud Native Computing Foundation) (1 page)
+### D.	The CNCF (Cloud Native Computing Foundation) (1 page)
 
 ---
 
