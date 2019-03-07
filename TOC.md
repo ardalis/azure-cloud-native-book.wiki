@@ -13,7 +13,8 @@
 
 ### B.	Candidate apps for Cloud Native (2 pages)
 
-### C.	The Azure Cloud Native Development Stack (10 pages)
+### C.	The Azure Cloud Native Development Stack (3 pages)
+*These should link out to resources to get more info - this should just be a map not details*
 1.	Choosing an OS
 2.	.NET Core Platform
 3.	Tooling: IDE vs. Editor
