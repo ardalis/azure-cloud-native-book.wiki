@@ -246,14 +246,16 @@
 
 ---
 
-## XI. Automation (17 pages)
+## XI. Cloud Native DevOps (17 pages)
+**Go deep on anything related to microservices + devops**
 
 ### A.	Azure DevOps (5 pages)
-
+*How to use with microservices*
 1. Source control
 2. Task management
 
 ### B.	CI/CD pipelines (5 pages)
+*One per microservice?*
 
 ### C.	Infrastructure as code (5 pages)
 
