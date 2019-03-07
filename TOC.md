@@ -5,7 +5,7 @@
 
 1.	Thinking in terms of the cloud
 1.	Thinking in terms of microservices
-1.      Thinking in terms of containers
+1.	Thinking in terms of containers
 1.	Thinking in terms of fully-managed, cloud-vendor services
 1.	Thinking in terms of cloud-native design principles
 *       (Brief coverage of 12-Factor Application principles)
@@ -43,7 +43,10 @@
 1.	Container registries – ACR Implementation
 2.	Container orchestration - AKS Implementaton
 3.	Microservice development with Azure Dev Spaces
-4.      ACI for testing containers; not for multi-container or scalable scenarios
+### E.  Other Deployment options (not ideal for microservices)
+1.	App Service
+1.	ACI for testing containers; not for multi-container or scalable scenarios
+
 *No need to mention service fabric*
 
 ---
