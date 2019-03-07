@@ -81,6 +81,9 @@
 *	Development process using DevSpaces for Kubernetes (high level)
 2.	Azure Serverless (Functions and Logic Apps) implementation
 
+### D.  Central Configuration
+** Look for other points specific to developing cloud native apps / microservices and make sure we're covering concerns here - review against 12 factors**
+
 ---
 
 ## IV.	Communication Patterns (20 pages)
