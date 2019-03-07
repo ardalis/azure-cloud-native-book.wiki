@@ -1,5 +1,7 @@
 # Architecting Cloud Native .NET applications for Azure (v 0.2)
  
+**NOTE: Where do we talk about Azure Container Registry and Microsoft Container Registry (MCR)**
+
 ## I.	Introduction to Cloud Native Applications (16 pages)
 ### A.	Defining cloud native (10 pages max)
 
@@ -29,7 +31,9 @@
 
 ---
 
-## II.	Containerizing Cloud Native .NET applications (12 pages)
+## II.	Scaling Cloud Native .NET applications (12 pages)
+
+**Note: Discuss containers, orchestrators, and load balancers (and any other scaling tech)**
 
 ### A.	When to use containers and orchestrators  (3 pages)
 *       (Include coverage of Docker Desktop and Visual Studio Docker tooling)
@@ -46,6 +50,17 @@
 ### E.  Other Deployment options (not ideal for microservices)
 1.	App Service
 1.	ACI for testing containers; not for multi-container or scalable scenarios
+
+### B.	Load Balancing In Azure (3 pages)
+
+1. Level 4 vs. Level 7 Load Balancing
+2. Azure Load Balancer
+2. Azure Application Gateway
+
+### C.	Explore scalability features built-into various Azure services (5 pages)
+*       (Scalibility in Azure Functions)
+*       (Scalibility in AKS) - this can call forward to orchestrator chapter which should be next.
+
 
 *No need to mention service fabric*
 
@@ -122,22 +137,18 @@
 ---
 
 ## VI. Scaling and High Availability (10 pages)
+**Move to Chapter II**
+
+*Provide a high level discussion of scalability and HA as a primary driver/benefit for cloud native apps*
 
 ### A.	Application Scalability patterns (2 pages)
 
 1. Scaling up
 2. Scaling out
 3. X-, Y- and Z-Axis Scaling
+4. Load Balancing (theory)
 
-### B.	Load Balancing In Azure (3 pages)
 
-1. Level 4 vs. Level 7 Load Balancing
-2. Azure Load Balancer
-2. Azure Application Gateway
-
-### C.	Explore scalability features built-into various Azure services (5 pages)
-*       (Scalibility in Azure Functions)
-*       (Scalibility in AKS)
 
 ---
 
