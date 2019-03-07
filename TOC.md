@@ -38,10 +38,13 @@
 *       (Briefly cover container support for Azure Functions)
 ### C.	When to combine both approaches  (1 pages)
 *       (Complex Microservice apps deployed in K8s extended by Azure Functions)
-### D.	Implementing Containers in Azure (6 pages)
+*       (Can wrap an Azure Function in a container)
+### D.	Deploying Containers in Azure (6 pages)
 1.	Container registries – ACR Implementation
 2.	Container orchestration - AKS Implementaton
 3.	Microservice development with Azure Dev Spaces
+4.      ACI for testing containers; not for multi-container or scalable scenarios
+*No need to mention service fabric*
 
 ---
  
