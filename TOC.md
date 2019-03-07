@@ -57,6 +57,7 @@
 
 ### B.	Mapping eShop to Azure services
 *       (Overview of the Azure managed services that are consumed by eShop)
+*There are slides in the eBook and Cesar's Ignite session that can demonstrate this*
 
 ### C.	Hosting the eShop application
 
