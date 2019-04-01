@@ -8,11 +8,11 @@
 1.	Thinking in terms of the cloud
 1.	Thinking in terms of microservices
 1.	Thinking in terms of containers
-1.	Thinking in terms of fully-managed, cloud-vendor services
-1.	Thinking in terms of cloud-native design principles
+1.	Thinking in terms of cloud-hosted services
+1.	Thinking in terms of modern system design
 *       (Brief coverage of 12-Factor Application principles)
 *       (Cover needs that cloud native addresses: resiliency, scalability, HR)       
-1.	Thinking in terms of Automation, DevOps and Orchestration
+1.	Thinking in terms of Automation
 *       (Emphasis on integrating GitHub for SCM and Azure DevOps for CI/CD)
 
 *Note: Mention The CNCF (Cloud Native Computing Foundation) (1 page)*
@@ -26,10 +26,6 @@
 3.	Tooling: IDE vs. Editor
 4.	Source control in GitHub
 5.	CI/CD in Azure DevOps
-6.	Microservice team development with Azure Dev Spaces
-
-
-
 ---
 
 ## II.	Scaling Cloud Native .NET applications (12 pages)
