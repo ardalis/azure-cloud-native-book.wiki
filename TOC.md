@@ -83,8 +83,8 @@
 ---
 
 ## IV.	Communication Patterns (20 pages)
-
-### A.	API Gateway (5 pages) - Keep high level and link to details
+### A.	Distributed Architecture - Short Communication Discussion
+### B.	API Gateway (5 pages) - Keep high level and link to details
 *       (Explain as "Single Facade" for your back-end Microservices)
 1.	Azure API Management 
 *       (When to use and explore its feature set, especially for customers and partners)
@@ -92,7 +92,7 @@
 *       (Open-source gateway for simple microservice applications)
 *       (Maybe better for single app)
 
-### B.	Interservice Communication (10-15 pages) - probably a lot of diagrams in this section
+### C.	Interservice Communication (10-15 pages) - probably a lot of diagrams in this section
 
 1.	Request/Response Messaging
 *       (When appropriate to implement)
