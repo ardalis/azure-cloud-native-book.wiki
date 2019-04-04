@@ -82,7 +82,7 @@
 
 ---
 
-## IV.	Communication Patterns (20 pages)
+## IV.	Microservice Communication Patterns (20 pages)
 ### A.	Communication Patterns Discussion
 ### B.	API Gateway (5 pages) - Keep high level and link to details
 *       (Explain as "Single Facade" for your back-end Microservices)
