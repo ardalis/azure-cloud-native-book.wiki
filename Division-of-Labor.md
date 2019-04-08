@@ -1,3 +1,10 @@
-1. What is Cloud Native (RV)
-2. Cloud Infrastructure for Containers (SS)
-3. 
+1. Introduction to Cloud Native (RV)
+2. Scaling Cloud Native .NET applications (SS)
+3. Implementing a Cloud Native App (RV)
+4. Microservice Communication Patterns (RV)
+5. Distributed Data (RV)
+6. Resiliency (RV)
+7. Monitoring and Health (SS)
+8. Identity (SS)
+9. Security (SS)
+10. Cloud Native DevOps (SS)
