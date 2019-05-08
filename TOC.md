@@ -84,19 +84,23 @@
 
 ## IV.	Microservice Communication Patterns (20 pages)
 ### A.	Communication Patterns Discussion
-### B.	API Gateway (5 pages) - Keep high level and link to details
+### B.	Front-End Communication API Gateway 
 *       (Explain as "Single Facade" for your back-end Microservices)
-1.	Azure API Management 
+1.	Azure API Management as an API Gateway
 *       (When to use and explore its feature set, especially for customers and partners)
 2.	Ocelet project 
 *       (Open-source gateway for simple microservice applications)
 *       (Maybe better for single app)
 
-### C.	Interservice Communication (10-15 pages) - probably a lot of diagrams in this section
+### C.	Cross-Service Communication (10-15 pages) - probably a lot of diagrams in this section
 
-1.	Request/Response Messaging
-*       (When appropriate to implement)
-*       (Mention Aggregator Pattern)
+1.	Queries - Request/Response Messaging
+*       Request/Responsey Messaging
+*       Materialized View Pattern
+*       Service Aggregator Pattern
+*       Request/Reply Pattern
+*       SignalR Services
+*       gRpc
 2.	Notification and Request/Async Response Messaging
 *       (Include Request/Reply - Sync over Async)
   -	Azure Storage Queue implementation
