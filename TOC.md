@@ -87,7 +87,6 @@
 ### B.	Front-End Communication API Gateway 
 *       (Explain as "Single Facade" for your back-end Microservices)
 1.	Azure API Management as an API Gateway
-*       (When to use and explore its feature set, especially for customers and partners)
 2.	Ocelet project 
 *       (Open-source gateway for simple microservice applications)
 *       (Maybe better for single app)
