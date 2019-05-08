@@ -95,21 +95,20 @@
 ### C.	Cross-Service Communication (10-15 pages) - probably a lot of diagrams in this section
 
 1.	Queries - Request/Response Messaging
-*       Request/Responsey Messaging
+*       Request/Response Messaging
 *       Materialized View Pattern
 *       Service Aggregator Pattern
 *       Request/Reply Pattern
 *       SignalR Services
 *       gRpc
-2.	Notification and Request/Async Response Messaging
-*       (Include Request/Reply - Sync over Async)
-  -	Azure Storage Queue implementation
-  -	Azure Service Bus implementation
-3.	Pub-Sub Messaging
-*       (Pattern and Integration Events)
-  -	Azure Service Bus – Topics Implementation
-  -	Azure Event Grid implementation
-  -	Real-time push notification with Azure SignalR Service implementation
+2.	Commands
+*       Azure Storage Queues
+  -	Azure Service Bus Queues
+3.	Events
+*       Azure Service Bus Topics
+  -	Azure Event Grid
+  -	Azure Event Hub
+
 
 ---
 
