@@ -99,7 +99,6 @@
 *       Service Aggregator Pattern
 *       Request/Reply Pattern
 *       SignalR Services
-*       gRpc
 2.	Commands
 *       Azure Storage Queues
 *       Azure Service Bus Queues
