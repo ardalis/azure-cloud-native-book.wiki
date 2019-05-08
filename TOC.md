@@ -86,7 +86,6 @@
 *       (Would this be better named, Distributed Communication?)
 ### A.	Communication Patterns Discussion
 ### B.	Front-End Communication API Gateway
-#### Hey 
 *       (Explain as "Single Facade" for your back-end Microservices)
 1.	Azure API Management as an API Gateway
 2.	Ocelet project 
