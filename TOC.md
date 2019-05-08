@@ -103,13 +103,12 @@
 *       gRpc
 2.	Commands
 *       Azure Storage Queues
-  -	Azure Service Bus Queues
+*       Azure Service Bus Queues
 3.	Events
 *       Azure Service Bus Topics
-  -	Azure Event Grid
-  -	Azure Event Hub
-
-
+*       Azure Event Grid
+*       Azure Event Hub
+  -	(Blah)
 ---
 
 ## V.	Distributed Data (15 pages)
