@@ -5,6 +5,6 @@
 5. Distributed Data (RV)
 6. Resiliency (RV)
 7. Monitoring and Health (SS)
-8. Identity (RV)
+8. Identity (SS)
 9. Security (SS)
 10. Cloud Native DevOps (SS)
